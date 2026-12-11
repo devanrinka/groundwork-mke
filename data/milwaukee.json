@@ -1,6 +1,78 @@
 {
   "editions": [
     {
+      "date": "2026-12-11T06:26:19.699Z",
+      "editionDate": "December 11, 2026",
+      "projectCount": 5,
+      "projects": [
+        {
+          "name": "Central Standard Distillery at Harley-Davidson Campus",
+          "type": "renovation",
+          "location": "Milwaukee, WI",
+          "status": "Announced",
+          "developer": "Central Standard Distillery",
+          "architect": null,
+          "scale": "20-fold growth in production capacity",
+          "summary": "Central Standard Distillery has revealed the opening date for its new facility located at the Harley-Davidson campus. The project significantly expands the distillery's production capacity by 20 times.",
+          "source": "Urban Milwaukee",
+          "date": "Wed, 09 Dec 2026",
+          "link": "https://urbanmilwaukee.com/2026/12/09/central-standard-reveals-opening-date-for-new-distillery/"
+        },
+        {
+          "name": "Microsoft Data Center in Sturtevant",
+          "type": "ground-up",
+          "location": "Sturtevant, WI",
+          "status": "Announced",
+          "developer": "Microsoft",
+          "architect": null,
+          "scale": "70-acre site",
+          "summary": "Microsoft is planning another data center in Sturtevant by retrofitting an existing warehouse on a 70-acre property it recently purchased.",
+          "source": "Urban Milwaukee",
+          "date": "Wed, 09 Dec 2026",
+          "link": "https://urbanmilwaukee.com/2026/12/09/microsoft-plans-another-data-center-on-property-in-sturtevant/"
+        },
+        {
+          "name": "Wacker Neuson Facility Expansion",
+          "type": "renovation",
+          "location": "Menomonee Falls, WI",
+          "status": "Permits filed",
+          "developer": "Wacker Neuson America Corp.",
+          "architect": null,
+          "scale": "Nearly 100,000 sqft expansion · 550,000 sqft total facility",
+          "summary": "Wacker Neuson has submitted plans to expand its existing manufacturing facility by nearly 100,000 square feet. The expansion supports the company's goal of bringing 360 employees to the campus by the end of 2027.",
+          "source": "BizTimes Milwaukee",
+          "date": "Fri, 11 Dec 2026",
+          "link": "https://biztimes.com/wacker-neuson-plans-nearly-100000-square-foot-expansion-in-menomonee-falls/"
+        },
+        {
+          "name": "Aries Industries Headquarters Expansion",
+          "type": "renovation",
+          "location": "Waukesha, WI",
+          "status": "Announced",
+          "developer": "Aries Industries Inc.",
+          "architect": null,
+          "scale": "50,000 sqft footprint (increased from 27,000 sqft)",
+          "summary": "Aries Industries is expanding its Waukesha headquarters to nearly double its production capacity. The project includes a new truck buildout facility and expanded robotic assembly and repair areas.",
+          "source": "BizTimes Milwaukee",
+          "date": "Fri, 11 Dec 2026",
+          "link": "https://biztimes.com/aries-industries-nearly-doubling-waukesha-production-capacity-adding-jobs/"
+        },
+        {
+          "name": "Rehlko Kenosha Plant",
+          "type": "ground-up",
+          "location": "Kenosha, WI",
+          "status": "Grand opening",
+          "developer": "Rehlko",
+          "architect": null,
+          "scale": "Doubled eFRAME product production capacity",
+          "summary": "Glendale-based Rehlko has officially opened its newest manufacturing plant in Kenosha with a ribbon-cutting ceremony. The facility doubles the company's production capacity for industrial generator enclosures.",
+          "source": "BizTimes Milwaukee",
+          "date": "Fri, 11 Dec 2026",
+          "link": "https://biztimes.com/rehlko-opens-new-kenosha-plant-new-capacity-doubling-eframe-product-production/"
+        }
+      ]
+    },
+    {
       "date": "2026-11-26T22:09:50.691Z",
       "editionDate": "November 26, 2026",
       "projectCount": 3,
@@ -698,65 +770,6 @@
           "source": "BizTimes Milwaukee",
           "date": "Fri, 07 Aug 2026",
           "link": "https://biztimes.com/biztimes-editor-talks-on-channel-12-about-wipflis-plans-to-move-its-hq-downtown/"
-        }
-      ]
-    },
-    {
-      "date": "2026-07-30T15:11:46.922Z",
-      "editionDate": "July 30, 2026",
-      "projectCount": 4,
-      "projects": [
-        {
-          "name": "Medical College of Wisconsin Student Housing",
-          "type": "ground-up",
-          "location": "Wauwatosa, WI",
-          "status": "Building",
-          "developer": "Medical College of Wisconsin",
-          "architect": null,
-          "scale": "266 units · $70 million",
-          "summary": "The Medical College of Wisconsin is constructing its first-ever student housing, a $70 million, four-story complex comprising 266 units. This project aims to provide more affordable housing options on the campus.",
-          "source": "Urban Milwaukee",
-          "date": "Wed, 29 Jul 2026",
-          "link": "https://urbanmilwaukee.com/2026/07/29/medical-college-of-wisconsin-building-first-student-housing-in-its-history/"
-        },
-        {
-          "name": "Carmen Southgate Campus",
-          "type": "ground-up",
-          "location": "Milwaukee, WI",
-          "status": "Grand opening",
-          "developer": "Carmen Schools",
-          "architect": null,
-          "scale": "$55 million",
-          "summary": "Carmen Schools has unveiled its new $55 million Southgate Campus, a three-story school featuring a STEAM lab, a large gym, and common areas. The new campus is scheduled to open later this month.",
-          "source": "Urban Milwaukee",
-          "date": "Tue, 28 Jul 2026",
-          "link": "https://urbanmilwaukee.com/2026/07/28/carmen-unveils-55-million-southgate-campus/"
-        },
-        {
-          "name": "Concordia University Wisconsin School of Nursing Expansion",
-          "type": "renovation",
-          "location": "Mequon, WI",
-          "status": "Announced",
-          "developer": "Concordia University Wisconsin",
-          "architect": null,
-          "scale": "Expanded educational capacity",
-          "summary": "Concordia University Wisconsin is investing in a major expansion of its School of Nursing facilities to address growing shortages in nursing and healthcare professionals. This initiative aims to strengthen the region's healthcare workforce pipeline.",
-          "source": "BizTimes Milwaukee",
-          "date": "Thu, 30 Jul 2026",
-          "link": "https://biztimes.com/concordia-expands-health-care-education-to-strengthen-wisconsins-workforce-pipeline/"
-        },
-        {
-          "name": "The Harvest at Pabst Farms",
-          "type": "master-plan",
-          "location": "Oconomowoc, WI",
-          "status": "Announced",
-          "developer": "Cobalt Partners",
-          "architect": null,
-          "scale": "Mixed-use combining housing, employment, retail, hospitality, recreation, open space",
-          "summary": "The Harvest at Pabst Farms is a large mixed-use master-planned community in Oconomowoc, designed to integrate housing, employment, retail, hospitality, recreation, and open spaces. Developed by Cobalt Partners, the project aims to support regional growth by addressing various community needs.",
-          "source": "BizTimes Milwaukee",
-          "date": "Thu, 30 Jul 2026",
-          "link": "https://biztimes.com/the-harvest-at-pabst-farms-cultivating-regional-growth-and-opportunity/"
         }
       ]
     }
